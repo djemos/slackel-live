@@ -522,3 +522,4 @@ picom
 uthash
 setconf
 xsettingsd
+python-distutils-extra
