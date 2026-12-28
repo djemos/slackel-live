@@ -518,3 +518,7 @@ orchis-theme
 qogir-theme
 xdg-desktop-portal
 xdg-desktop-portal-gtk
+picom
+uthash
+setconf
+xsettingsd
