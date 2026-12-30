@@ -320,3 +320,4 @@ liburing
 json-glib
 libnvme
 nvme-cli
+daemon
