@@ -524,4 +524,3 @@ setconf
 xsettingsd
 python-distutils-extra
 memtest86+
-edk2-ovmf
